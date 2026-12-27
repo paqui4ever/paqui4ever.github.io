@@ -1,0 +1,73 @@
+cv:
+  name: Silvano Picard
+  label: Research Intern & Computer Science Student
+  email: s.rene.picard@gmail.com
+  location: Buenos Aires, Argentina
+  image: ""
+  summary: >-
+    Research Intern at the Computational Simulation Center (CSC-CONICET) and
+    4th-year BSc+MSc in Computer Science student, working on generative
+    diffusion models for inverse problems and mechanistic interpretability.
+
+  social_networks:
+    - network: GitHub
+      username: paqui4ever
+    - network: LinkedIn
+      username: silvano-picard
+
+  sections:
+    Education:
+      - institution: University of Buenos Aires (UBA)
+        location: Buenos Aires, Argentina
+        area: Computer Science
+        studyType: BSc+MSc in Computer Science
+        start_date: 2023
+        end_date: present
+        highlights:
+          - Currently in the fourth year of studies.
+
+      - institution: Colegio Nacional de Buenos Aires
+        location: Buenos Aires, Argentina
+        studyType: High School
+
+    Experience:
+      - company: Computational Simulation Center (CSC-CONICET)
+        position: Research Intern
+        location: Buenos Aires, Argentina
+        start_date: 2026-07
+        end_date: present
+        summary: >-
+          Researching generative diffusion models for inverse problems in
+          optoacoustic tomography and building simulation tooling for deep
+          learning on refractive index datasets.
+        highlights:
+          - Generative diffusion models applied to optoacoustic tomography inverse problems.
+          - Built a THz signal simulator (PyTorch, NumPy) to train deep learning models on refractive index datasets.
+
+    Projects:
+      - name: GiGANtic
+        summary: Compact PyTorch library implementing classic and modern GAN architectures.
+        url: https://github.com/paqui4ever/GiGANtic
+        highlights:
+          - Implemented Wasserstein GAN (WGAN), EBGAN, DC-GAN, and InfoGAN in PyTorch.
+
+      - name: Bumblebee
+        summary: Compact Transformers library replicating the Attention Is All You Need paper.
+        url: https://github.com/paqui4ever/Bumble-Bee
+        highlights:
+          - Clean from-scratch replication of the original Transformer architecture.
+
+      - name: Reinforcement Learning Experiments
+        summary: Hands-on exploration of the PPO algorithm.
+        highlights:
+          - Implemented and trained agents with PPO on MountainCar and MiniGrid DoorKey.
+
+    Skills:
+      - name: Machine Learning & Scientific Computing
+        icon: fa-solid fa-brain
+        keywords: "Python, PyTorch, NumPy, C, Git"
+
+    Interests:
+      - name: Research Areas
+        icon: fa-solid fa-flask
+        keywords: "Generative Modeling, Mechanistic Interpretability, Inverse Problems"
