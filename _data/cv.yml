@@ -6,8 +6,8 @@ cv:
   image: ""
   summary: >-
     Research Intern at the Computational Simulation Center (CSC-CONICET) and
-    4th-year BSc+MSc in Computer Science student, working on generative
-    diffusion models for inverse problems and mechanistic interpretability.
+    4th-year BSc+MSc in Computer Science student, working on mechanistic interpretability and generative
+    diffusion models for inverse problems. 
 
   social_networks:
     - network: GitHub
@@ -29,6 +29,8 @@ cv:
       - institution: Colegio Nacional de Buenos Aires
         location: Buenos Aires, Argentina
         studyType: High School
+        start_date: 2018
+        end_date: 2022
 
     Experience:
       - company: Computational Simulation Center (CSC-CONICET)

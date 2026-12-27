@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Open-source libraries and experiments.
+description: Open-source libraries and projects.
 nav: true
 nav_order: 2
 display_categories: [libraries, experiments]
